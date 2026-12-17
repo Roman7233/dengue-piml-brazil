@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Physics-informed machine learning framework for dengue transmission in Brazil"
+authors:
+  - family-names: Ullah
+    given-names: Roman
+    affiliation: "Department of General Studies, Higher Colleges of Technology, United Arab Emirates"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Roman7233/dengue-piml-brazil"
+keywords:
+  - dengue
+  - physics-informed machine learning
+  - universal differential equations
+  - Aedes aegypti
+  - forecasting
+  - Brazil
